@@ -67,11 +67,12 @@
   </details>
 
   <details>
-  <summary>Previously (16)</summary>
+  <summary>Previously (17)</summary>
   <br />
 
   Repository | Ended
   :--- | :---
+  [<kbd>RPI-ITWS-1100</kbd>](https://github.com/faisalnjs/RPI-ITWS-1100) | December 2026
   [<kbd>PrivateSIS</kbd>](https://github.com/faisalnjs/PrivateSIS) | October 2026
   [<kbd>Red-Tie-Reminders</kbd>](https://github.com/faisalnjs/Red-Tie-Reminders) | February 2026
   [<kbd>Mart-Mail</kbd>](https://github.com/faisalnjs/Mart-Mail) | January 2026
